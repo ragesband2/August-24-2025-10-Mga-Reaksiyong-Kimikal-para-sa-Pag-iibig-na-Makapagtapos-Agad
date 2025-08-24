@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Mga Reaksiyong Kimikal para sa Pag-iibig na Makapagtapos Agad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .reaction-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .reaction-card {
+            transition: all 0.3s ease;
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="bg-purple-900 text-white p-4">
+    <div class="container mx-auto max-w-4xl py-8 px-4">
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-pink-400 to-yellow-400 bg-clip-text text-transparent">
+                10 Mga Reaksiyong Kimikal para sa Pag-iibig na Makapagtapos Agad
+            </h1>
+            <p class="text-xl opacity-90">I-click mo ang anumang reaksiyon o balita upang pakinggan ang paliwanag!</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            <!-- Reaksiyon 1 -->
+            <div class="reaction-card bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 cursor-pointer border border-white border-opacity-20" onclick="speakText(this.dataset.text)">
+                <div class="flex items-center mb-3">
+                    <span class="text-3xl mr-3">1</span>
+                    <span class="text-4xl">🧪</span>
+                </div>
+                <h3 class="font-semibold text-lg mb-2">Desintoksikasyon</h3>
+                <p class="text-sm opacity-80">Pag-alis ng mga nakakalason na memorya tulad ng lason mula sa iyong sistema</p>
+                <audio preload="none" style="display:none;"></audio>
+            </div>
+
+            <!-- Reaksiyon 2 -->
+            <div class="reaction-card bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 cursor-pointer border border-white border-opacity-20" onclick="speakText(this.dataset.text)">
+                <div class="flex items-center mb-3">
+                    <span class="text-3xl mr-3">2</span>
+                    <span class="text-4xl">🔥</span>
+                </div>
+                <h3 class="font-semibold text-lg mb-2">Pagpapahinga</h3>
+                <p class="text-sm opacity-80">Pagbaburn ng mga tulay sa utak upang maiwasan ang pagbalik</p>
+                <audio preload="none" style="display:none;"></audio>
+            </div>
+
+            <!-- Reaksiyon 3 -->
+            <div class="reaction-card bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 cursor-pointer border border-white border-opacity-20" onclick="speakText(this.dataset.text)">
+                <div class="flex items-center mb-3">
+                    <span class="text-3xl mr-3">3</span>
+                    <span class="text-4xl">💨</span>
+                </div>
+                <h3 class="font-semibold text-lg mb-2">Pag-evaporasyon</h3>
+                <p class="text-sm opacity-80">Paghintay na ang matinding emosyon ay magiging singaw nang natural</p>
+                <audio preload="none" style="display:none;"></audio>
+            </div>
+
+            <!-- Reaksiyon 4 -->
+            <div class="reaction-card bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 cursor-pointer border border-white border-opacity-20" onclick="speakText(this.dataset.text)">
+                <div class="flex items-center mb-3">
+                    <span class="text-3xl mr-3">4</span>
+                    <span class="text-4xl">⚗️</span>
+                </div>
+                <h3 class="font-semibold text-lg mb-2">Pagdistilya</h3>
+                <p class="text-sm opacity-80">Paghihiwalay ng tunay na nararamdaman mula sa mga distortadong memorya</p>
+                <audio preload="none" style="display:none;"></audio>
+            </div>
+
+            <!-- Reaksiyon 5 -->
+            <div class="reaction-card bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 cursor-pointer border border-white border-opacity-20" onclick="speakText(this.dataset.text)">
+                <div class="flex items-center mb-3">
+                    <span class="text-3xl mr-3">5</span>
+                    <span class="text-4xl">🌱</span>
+                </div>
+                <h3 class="font-semibold text-lg mb-2">Pagbubukid</h3>
+                <p class="text-sm opacity-80">Pagtatanim ng mga bagong pananaw at posibilidad</p>
+                <audio preload="none" style="display:none;"></audio>
+            </div>
+
+            <!-- Reaksiyon 6 -->
+            <div class="reaction-card bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 cursor-pointer border border-white border-opacity-20" onclick="speakText(this.dataset.text)">
+                <div class="flex items-center mb-3">
+                    <span class="text-3xl mr-3">6</span>
+                    <span class="text-4xl">🔄</span>
+                </div>
+                <h3 class="font-semibold text-lg mb-2">Pagrecrystallize</h3>
+                <p class="text-sm opacity-80">Pagbuo ng mga bagong positibong pattern sa iyong araw-araw na buhay</p>
+                <audio preload="none" style="display:none;"></audio>
+            </div>
+
+            <!-- Reaksiyon 7 -->
+            <div class="reaction-card bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 cursor-pointer border border-white border-opacity-20" onclick="speakText(this.dataset.text)">
+                <div class="flex items-center mb-3">
+                    <span class="text-3xl mr-3">7</span>
+                    <span class="text-4xl">🧬</span>
+                </div>
+                <h3 class="font-semibold text-lg mb-2">Pagmutasyon</h3>
+                <p class="text-sm opacity-80">Pagbabago ng iyong emosyonal na DNA sa pamamagitan ng sariling pag-iisip</p>
+                <audio preload="none" style="display:none;"></audio>
+            </div>
+
+            <!-- Reaksiyon 8 -->
+            <div class="reaction-card bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 cursor-pointer border border-white border-opacity-20" onclick="speakText(this.dataset.text)">
+                <div class="flex items-center mb-3">
+                    <span class="text-3xl mr-3">8</span>
+                    <span class="text-4xl">🌊</span>
+                </div>
+                <h3 class="font-semibold text-lg mb-2">Pagdilusyon</h3>
+                <p class="text-sm opacity-80">Pagbawas ng konsentrasyon ng masakit na memorya sa paglipas ng panahon</p>
+                <audio preload="none" style="display:none;"></audio>
+            </div>
+
+            <!-- Reaksiyon 9 -->
+            <div class="reaction-card bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 cursor-pointer border border-white border-opacity-20" onclick="speakText(this.dataset.text)">
+                <div class="flex items-center mb-3">
+                    <span class="text-3xl mr-3">9</span>
+                    <span class="text-4xl">🧹</span>
+                </div>
+                <h3 class="font-semibold text-lg mb-2">Pagpuripikasyon</h3>
+                <p class="text-sm opacity-80">Paglilinis ng emosyonal na kalamnan at negatibong mga saloobin</p>
+                <audio preload="none" style="display:none;"></audio>
+            </div>
+
+            <!-- Reaksiyon 10 -->
+            <div class="reaction-card bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 cursor-pointer border border-white border-opacity-20" onclick="speakText(this.dataset.text)">
+                <div class="flex items-center mb-3">
+                    <span class="text-3xl mr-3">10</span>
+                    <span class="text-4xl">✨</span>
+                </div>
+                <h3 class="font-semibold text-lg mb-2">Pagtransmutasyon</h3>
+                <p class="text-sm opacity-80">Pagbabago ng emosyonal na sakit bilang katalista ng personal na pag-unlad</p>
+                <audio preload="none" style="display:none;"></audio>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <button id="summaryBtn" class="bg-gradient-to-r from-pink-500 to-yellow-500 hover:from-pink-600 hover:to-yellow-600 text-white font-bold py-4 px-8 rounded-full shadow-lg transform transition-all duration-300 hover:scale-105 focus:outline-none focus:ring-4 focus:ring-pink-300" onclick="speakSummary()">
+                <i class="fas fa-brain mr-2"></i>
+                Pakinggan ang Buong Balita
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Set up speech synthesis
+        const synth = window.speechSynthesis;
+
+        // Define texts for each reaction in Tagalog
+        const reactionTexts = [
+            "Desintoksikasyon ay naglalayong alisin ang mga nakakalason na memorya tulad ng lason mula sa iyong sistema. Ito ay nangangahulugang malibangang consciously ang mga mapanganib na pattern ng pag-iisip at emosyonal na labi na hindi na nakabubuhay sa iyo.",
+            
+            "Pagpapahinga ay nangangahulugang pagbaburn ng mga tulay sa utak upang maiwasan ang pagbalik. Ito ay tungkol sa paggawa ng isang matatag na desisyon na lumipat palayo at huwag bumalik, na pinupuksa ang oportunidad para sa regresyon.",
+            
+            "Pag-evaporasyon ay nagbibigay-daan sa matinding emosyon na magiging singaw nang natural. Tulad ng tubig na naging singaw, ito ay proseso kung saan ang mga damdamin ay humihina sa loob ng panahon sa halip na pilitin ito.",
+            
+            "Pagdistilya ay naghihiwalay ng tunay na nararamdaman mula sa mga distortadong memorya. Sa pamamagitan ng pag-filter sa iyong mga emosyon, maaari mong makilala kung ano ang tunay na mahalaga kumpara sa mga natutunan ng pagkawasak.",
+            
+            "Pagbubukid ay pagtatanim ng mga bagong pananaw at posibilidad. Katulad ng isang butil na kailangang oras at pangangalaga upang tumubo, ang mga bagong paraan ng pag-iisip ay kailangang tiyakin at paunlarin.",
+            
+            "Pagrecrystallize ay pagbuo ng mga bagong positibong pattern sa iyong araw-araw na buhay. Ang prosesong ito ay simbolo kung paano maaaring restruktura ang iyong mga routine at ugali upang suportahan ang paggaling.",
+            
+            "Pagmutasyon ay pagbabago ng iyong emosyonal na DNA sa pamamagitan ng sariling pag-iisip. Sa pamamagitan ng pagsusuri sa iyong mga paniniwala at pananaw, maaari kang gumawa ng pundamental na pagbabago sa iyong pagproseso ng pag-ibig at pagkawasak.",
+            
+            "Pagdilusyon ay pagbawas ng konsentrasyon ng masakit na memorya sa paglipas ng panahon. Tulad ng pagdagdag ng tubig sa malakas na alkohol, ito ay nagpapababa ng epekto ng nakakasakit na karanasan hanggang sa maging managot.",
+            
+            "Pagpuripikasyon ay paglilinis ng emosyonal na kalamnan at negatibong mga saloobin. Ang prosesong ito ay nangangahulugang pag-aalis ng emosyonal na kalamnan, katulad ng pag-aayos ng isang maruming kuwarto, upang lumikha ng espasyo para sa positibo.",
+            
+            "Pagtransmutasyon ay pagbabago ng emosyonal na sakit bilang katalista ng personal na pag-unlad. Sa alkimya, ang mga metal na base ay naging ginto; gayundin, ang iyong pagkawasak ay maaaring maging karunungan, lakas, at pagiging matatag."
+        ];
+
+        // Add data attributes to reaction cards
+        document.querySelectorAll('.reaction-card').forEach((card, index) => {
+            card.dataset.text = reactionTexts[index];
+        });
+
+        function speakText(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            // Choose a random voice
+            const voices = synth.getVoices();
+            if (voices.length > 0) {
+                const femaleVoices = voices.filter(voice => voice.name.includes('Female') || voice.name.includes('Google UK English Female'));
+                if (femaleVoices.length > 0) {
+                    utterance.voice = femaleVoices[Math.floor(Math.random() * femaleVoices.length)];
+                } else {
+                    utterance.voice = voices[0];
+                }
+            }
+            
+            synth.speak(utterance);
+            
+            // Add visual feedback
+            const card = event.currentTarget;
+            card.classList.add('pulse-animation');
+            setTimeout(() => {
+                card.classList.remove('pulse-animation');
+            }, 2000);
+        }
+
+        function speakSummary() {
+            const summaryText = `Ang mga sampung reaksiyong kimikal na ito ay nagpapakita ng mga kapaki-pakinabang na teknika sa pag-iibig para sa paglipat. Magkasama, sila ay binubuo ng isang komprehensibong diskarte sa paggaling: desintoksikasyon ng mga nakakalason na memorya, pagpapahinga ng mga ugnayan, pag-evaporasyon ng matinding emosyon, pagdistilya ng tunay na nararamdaman, pagbubukid ng mga bagong pananaw, pagrecrystallize ng positibong mga pattern, pagmutasyon ng emosyonal na pattern, pagdilusyon ng masakit na memorya, pagpuripikasyon ng emosyonal na kalamnan, at pagtransmutasyon ng emosyonal na sakit bilang katalista ng personal na pag-unlad. Tandaan, ang paggaling ay hindi tuwid ngunit sumusunod sa kanyang sariling likas na kimika.`;
+            
+            if (synth.speaking) {
+                synth.cancel();
+            }
+
+            const utterance = new SpeechSynthesisUtterance(summaryText);
+            utterance.rate = 0.85;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            const voices = synth.getVoices();
+            if (voices.length > 0) {
+                const femaleVoices = voices.filter(voice => voice.name.includes('Female') || voice.name.includes('Google UK English Female'));
+                if (femaleVoices.length > 0) {
+                    utterance.voice = femaleVoices[Math.floor(Math.random() * femaleVoices.length)];
+                } else {
+                    utterance.voice = voices[0];
+                }
+            }
+            
+            synth.speak(utterance);
+            
+            // Visual feedback for button
+            const btn = document.getElementById('summaryBtn');
+            btn.classList.add('pulse-animation');
+            setTimeout(() => {
+                btn.classList.remove('pulse-animation');
+            }, 2000);
+        }
+
+        // Initialize voices after they're loaded
+        window.addEventListener('load', () => {
+            if (synth.onvoiceschanged !== undefined) {
+                synth.onvoiceschanged = () => {};
+            }
+        });
+    </script>
+</body>
+</html>
